@@ -1,5 +1,5 @@
 {
-  "app": "npx tsx src/main.ts",
+  "app": "node src/main.ts",
   "context": {
     "@aws-cdk/core:newStyleStackSynthesis": true
   },
